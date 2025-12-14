@@ -1,0 +1,43 @@
+{
+  "environment": "ContinuousPendulumEnv (simulated, domain-randomized training)",
+  "ppo_train_steps": 14400,
+  "sac_train_steps": 7200,
+  "train_time_sec": {
+    "ppo": 40.36,
+    "sac": 37.93
+  },
+  "nominal_physics": {
+    "random": {
+      "mean_return": -373.91,
+      "std_return": 59.06,
+      "mean_final_abs_rad": 1.429
+    },
+    "ppo": {
+      "mean_return": -8.38,
+      "std_return": 4.75,
+      "mean_final_abs_rad": 0.1757
+    },
+    "sac": {
+      "mean_return": -5.25,
+      "std_return": 3.94,
+      "mean_final_abs_rad": 0.1162
+    }
+  },
+  "perturbed_physics": {
+    "random": {
+      "mean_return": -304.99,
+      "std_return": 71.89,
+      "mean_final_abs_rad": 1.0291
+    },
+    "ppo": {
+      "mean_return": -50.8,
+      "std_return": 96.82,
+      "mean_final_abs_rad": 0.4229
+    },
+    "sac": {
+      "mean_return": -31.7,
+      "std_return": 68.78,
+      "mean_final_abs_rad": 0.1761
+    }
+  }
+}
